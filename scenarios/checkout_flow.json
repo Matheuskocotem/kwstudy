@@ -1,0 +1,7 @@
+{
+  "plan_id": "PLAN-2",
+  "name": "Checkout happy path only",
+  "tests": [
+    "SAUCE-1"
+  ]
+}

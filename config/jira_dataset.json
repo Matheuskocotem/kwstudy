@@ -1,0 +1,11 @@
+{
+  "SAUCE-1": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "product": "Sauce Labs Backpack"
+  },
+  "SAUCE-3": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  }
+}

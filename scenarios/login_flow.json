@@ -1,0 +1,7 @@
+{
+  "plan_id": "PLAN-3",
+  "name": "Login tests",
+  "tests": [
+    "SAUCE-2"
+  ]
+}

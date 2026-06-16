@@ -1,0 +1,55 @@
+{
+  "jira_id": "SAUCE-3",
+  "context": "saucedemo",
+  "dataset": {
+    "username": "$JIRA{username}",
+    "password": "$JIRA{password}"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "keywords": [
+        {
+          "keyword": "OpenSite",
+          "param": null
+        },
+        {
+          "keyword": "Login",
+          "param": {
+            "username": "$JIRA{username}",
+            "password": "$JIRA{password}"
+          }
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "keywords": [
+        {
+          "keyword": "SortProducts",
+          "param": {
+            "option": "Price (low to high)"
+          }
+        },
+        {
+          "keyword": "AddProductToCart",
+          "param": {
+            "product": "Sauce Labs Onesie"
+          }
+        },
+        {
+          "keyword": "AddProductToCart",
+          "param": {
+            "product": "Sauce Labs Bike Light"
+          }
+        },
+        {
+          "keyword": "AssertCartBadgeCount",
+          "param": {
+            "count": "2"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "jira_id": "SAUCE-1",
+  "context": "saucedemo",
+  "dataset": {
+    "username": "$JIRA{username}",
+    "password": "$JIRA{password}",
+    "product": "$JIRA{product}"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "keywords": [
+        {
+          "keyword": "OpenSite",
+          "param": null
+        },
+        {
+          "keyword": "Login",
+          "param": {
+            "username": "$JIRA{username}",
+            "password": "$JIRA{password}"
+          }
+        },
+        {
+          "keyword": "AssertUrlContains",
+          "param": {
+            "fragment": "inventory"
+          }
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "keywords": [
+        {
+          "keyword": "AddProductToCart",
+          "param": {
+            "product": "$JIRA{product}"
+          }
+        },
+        {
+          "keyword": "AssertCartBadgeCount",
+          "param": {
+            "count": "1"
+          }
+        },
+        {
+          "keyword": "GoToCart",
+          "param": null
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "keywords": [
+        {
+          "keyword": "AssertProductInCart",
+          "param": {
+            "product": "$JIRA{product}"
+          }
+        },
+        {
+          "keyword": "Checkout",
+          "param": null
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "keywords": [
+        {
+          "keyword": "FillCheckoutInfo",
+          "param": {
+            "first_name": "John",
+            "last_name": "Doe",
+            "zip": "12345"
+          }
+        },
+        {
+          "keyword": "FinishCheckout",
+          "param": null
+        },
+        {
+          "keyword": "AssertTextVisible",
+          "param": {
+            "text": "Thank you for your order!"
+          }
+        },
+        {
+          "keyword": "GetOrderConfirmation",
+          "param": null
+        }
+      ]
+    }
+  ]
+}

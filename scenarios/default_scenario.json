@@ -1,0 +1,9 @@
+{
+  "plan_id": "PLAN-1",
+  "name": "Full SauceDemo regression",
+  "tests": [
+    "SAUCE-1",
+    "SAUCE-2",
+    "SAUCE-3"
+  ]
+}

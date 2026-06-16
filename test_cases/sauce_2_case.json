@@ -1,0 +1,28 @@
+{
+  "jira_id": "SAUCE-2",
+  "context": "saucedemo",
+  "steps": [
+    {
+      "step": 1,
+      "keywords": [
+        {
+          "keyword": "OpenSite",
+          "param": null
+        },
+        {
+          "keyword": "Login",
+          "param": {
+            "username": "locked_out_user",
+            "password": "secret_sauce"
+          }
+        },
+        {
+          "keyword": "AssertLoginError",
+          "param": {
+            "message": "Sorry, this user has been locked out"
+          }
+        }
+      ]
+    }
+  ]
+}
